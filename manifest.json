@@ -1,0 +1,121 @@
+{
+  "name": "Kasir Pintar - Smart POS System",
+  "short_name": "Kasir Pintar",
+  "description": "Aplikasi kasir pintar yang dapat berjalan offline dengan fitur lengkap untuk mengelola transaksi penjualan",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "fullscreen"],
+  "background_color": "#ffffff",
+  "theme_color": "#6366f1",
+  "orientation": "any",
+  "scope": "/",
+  "id": "/kasir-pintar",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%236366f1'/%3E%3Cpath fill='%23ffffff' d='M128 64h256v32H128zm0 64h256v32H128zm-32 96h320c17.7 0 32 14.3 32 32v160c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V256c0-17.7 14.3-32 32-32zm32 48v32h64v-32h-64zm96 0v32h64v-32h-64zm96 0v32h64v-32h-64zm-192 64v32h64v-32h-64zm96 0v32h64v-32h-64zm96 0v32h64v-32h-64z'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%236366f1'/%3E%3Cpath fill='%23ffffff' d='M48 24h96v12H48zm0 24h96v12H48zm-12 36h120c6.6 0 12 5.4 12 12v60c0 6.6-5.4 12-12 12H36c-6.6 0-12-5.4-12-12V96c0-6.6 5.4-12 12-12zm12 18v12h24v-12H48zm36 0v12h24v-12H84zm36 0v12h24v-12h-24zM48 126v12h24v-12H48zm36 0v12h24v-12H84zm36 0v12h24v-12h-24z'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Crect width='72' height='72' fill='%236366f1'/%3E%3Cpath fill='%23ffffff' d='M18 9h36v4.5H18zm0 9h36v4.5H18zM13.5 31.5h45c2.5 0 4.5 2 4.5 4.5v22.5c0 2.5-2 4.5-4.5 4.5h-45c-2.5 0-4.5-2-4.5-4.5V36c0-2.5 2-4.5 4.5-4.5zm4.5 6.75v4.5h9v-4.5h-9zm13.5 0v4.5h9v-4.5h-9zm13.5 0v4.5h9v-4.5h-9zM18 47.25v4.5h9v-4.5h-9zm13.5 0v4.5h9v-4.5h-9zm13.5 0v4.5h9v-4.5h-9z'/%3E%3C/svg%3E",
+      "sizes": "72x72",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'%3E%3Crect width='540' height='720' fill='%23f9fafb'/%3E%3Ctext x='270' y='360' font-size='24' text-anchor='middle' fill='%236366f1'%3EKasir Pintar%3C/text%3E%3C/svg%3E",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "categories": ["business", "finance", "productivity"],
+  "lang": "id",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
+  "shortcuts": [
+    {
+      "name": "Transaksi Baru",
+      "short_name": "Transaksi",
+      "description": "Mulai transaksi baru",
+      "url": "/index.html",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' fill='%236366f1'/%3E%3Cpath fill='%23ffffff' d='M48 24c13.3 0 24 10.7 24 24s-10.7 24-24 24-24-10.7-24-24 10.7-24 24-24zm0 8v14h14c-1.7 6.6-7.6 11.5-14.5 11.5S35 54.6 33.3 48h14.7V32z'/%3E%3C/svg%3E",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Riwayat",
+      "short_name": "Riwayat",
+      "description": "Lihat riwayat transaksi",
+      "url": "/index.html?view=history",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' fill='%236366f1'/%3E%3Cpath fill='%23ffffff' d='M24 24h48v8H24zm0 16h48v8H24zm0 16h48v8H24zm0 16h32v8H24z'/%3E%3C/svg%3E",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Tambah Produk",
+      "short_name": "Produk",
+      "description": "Tambah produk baru",
+      "url": "/index.html?action=add-product",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' fill='%236366f1'/%3E%3Cpath fill='%23ffffff' d='M48 24v20H28v8h20v20h8V52h20v-8H56V24z'/%3E%3C/svg%3E",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "files": [
+        {
+          "name": "invoice",
+          "accept": ["image/*", "application/pdf"]
+        }
+      ]
+    }
+  },
+  "file_handlers": [
+    {
+      "action": "/open-file",
+      "accept": {
+        "text/csv": [".csv"],
+        "application/json": [".json"]
+      }
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+kasir",
+      "url": "/index.html?action=%s"
+    }
+  ],
+  "handle_links": "preferred",
+  "launch_handler": {
+    "client_mode": ["navigate-existing", "auto"]
+  }
+}
+
